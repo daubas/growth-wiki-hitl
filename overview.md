@@ -6,7 +6,7 @@ tags:
   - growth-wiki
   - hitl
   - webmcp
-status: draft
+status: stable
 ---
 
 # Growth Wiki HITL 總覽

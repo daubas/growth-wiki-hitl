@@ -6,7 +6,7 @@ tags:
   - question
   - monetization
   - youtube
-status: draft
+status: active
 ---
 
 # 開帳號前：我希望一次觀看最後換來什麼？
