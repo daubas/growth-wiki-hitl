@@ -1,0 +1,38 @@
+name: PR Gate
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  pr-gate:
+    name: pr-gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+        with:
+          path: head
+          persist-credentials: false
+
+      - name: Checkout base
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+
+      - name: Run PR Gate
+        # 優先用 base 分支的腳本檢查 PR 內容，避免 PR 自己改寬規則後自我放行。
+        # base 還沒有腳本時（首次導入）才退回 PR 內的版本。
+        # 注意：workflow 檔本身仍來自 PR，.github/** 的改動必須由人審查。
+        run: |
+          script=base/.github/scripts/check_pr_gate.py
+          if [ ! -f "$script" ]; then
+            echo "::warning::base 尚無 PR Gate 腳本，本次使用 PR 內版本"
+            script=head/.github/scripts/check_pr_gate.py
+          fi
+          python3 -B "$script" --root head

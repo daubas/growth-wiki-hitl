@@ -10,103 +10,86 @@ tags:
   - audience-retention
   - creator-growth
 status: draft
+stale_after: "2027-03-04"
 generated:
   by: creator-growth/gpt-5.6-luna
   at: "2026-11-11T12:35:00Z"
 sources:
   - id: youtube-performance-faq
     resource: https://support.google.com/youtube/answer/141805?hl=en
-    title: YouTube performance FAQ & Troubleshooting
-    author: google/youtube-help
-  - id: youtube-performance-faq-snapshot-2026-08-26
-    resource: /raw/youtube-performance-faq-2026-08-26.md
-    title: YouTube performance FAQ 原始快照（2026-08-26）
-  - id: youtube-performance-faq-snapshot-2026-08-28
-    resource: /raw/youtube-performance-faq-2026-08-28.md
-    title: YouTube performance FAQ 更新原始快照（2026-08-28）
+    title: "YouTube performance FAQ & Troubleshooting"
+    author: "google/youtube-help"
+    last_modified: "unknown"
+    accessed_at: "2026-08-27"
   - id: youtube-search-profiles-2026-06-04
     resource: https://blog.youtube/news-and-events/google-search-profiles-for-creators/
     title: "Introducing Search profiles: A new, official presence for creators on Google"
-    author: youtube/official-blog
-    last_modified: 2026-06-04
-  - id: youtube-search-profiles-snapshot-2026-08-27
-    resource: /raw/youtube-search-profiles-for-creators-2026-08-27.md
-    title: YouTube Search profiles 創作者官方搜尋身分頁原始快照（2026-08-27）
+    author: "youtube/official-blog"
+    last_modified: "2026-06-04"
   - id: youtube-rene-top-five-2024-07-11
     resource: https://blog.youtube/creator-and-artist-stories/renes-top-five-july-11-2024/
     title: "Rene’s Top Five on YouTube: July 11, 2024 edition"
-    author: human:rene-ritchie
-    publisher: youtube/official-blog
-    last_modified: 2026-08-28
-  - id: youtube-rene-top-five-snapshot-2026-08-31
-    resource: /raw/youtube-rene-top-five-creator-liaison-2026-08-31.md
-    title: YouTube Creator Liaison Rene’s Top Five 原始快照（2026-08-31）
+    author: "human:rene-ritchie"
+    last_modified: "2026-08-28"
   - id: youtube-creator-insider-algorithm-2026-09-01
     resource: https://www.youtube.com/watch?v=rHLjxrbXmmY
     title: "YouTube Algorithm 2026 - What Creators Need to Know"
-    author: human:todd-beaupre-and-rene-ritchie
-    publisher: youtube/creator-insider
-    last_modified: 2026-09-01
-  - id: youtube-creator-insider-algorithm-raw-2026-09-13
-    resource: /raw/youtube-creator-insider-algorithm-recommendation-system-beaupre-2026-09-13.md
-    title: "YouTube Creator Insider 推薦系統影片原始快照（2026-09-13）"
-    author: process:creator-growth-capture
-    last_modified: 2026-09-13
+    author: "human:todd-beaupre-and-rene-ritchie"
+    last_modified: "2026-09-01"
   - id: youtube-creator-insider-cooked-2026-09-06
     resource: https://www.youtube.com/watch?v=9stKUnKoUw4
     title: "If your subscribers don't watch is your video cooked?"
-    author: human:youtube-creator-insider-team
-    publisher: youtube/creator-insider
-    last_modified: 2026-09-06
-  - id: youtube-creator-insider-cooked-raw-2026-09-13
-    resource: /raw/youtube-creator-insider-subscriber-watch-algorithm-cooked-2026-09-13.md
-    title: "YouTube Creator Insider 訂閱者觀看焦慮短影片原始快照（2026-09-13）"
-    author: process:creator-growth-capture
-    last_modified: 2026-09-13
+    author: "human:youtube-creator-insider-team"
+    last_modified: "2026-09-06"
   - id: youtube-creator-insider-practice-mode-search-profiles-2026-08-14
     resource: https://www.youtube.com/watch?v=Olq_R5oPnm8
     title: "New! Practice Mode, Copyright Email, Qualified Views, and Search Profiles Update"
-    author: human:rene-ritchie
-    publisher: youtube/creator-insider
-    last_modified: 2026-08-14
-  - id: youtube-creator-insider-practice-mode-search-profiles-raw-2026-09-14
-    resource: /raw/youtube-creator-insider-practice-mode-copyright-email-qualified-views-search-profiles-2026-09-14.md
-    title: "YouTube Creator Insider Practice Mode／Copyright Email／Qualified Views／Search Profiles 影片原始快照（2026-09-14）"
-    author: process:creator-growth-capture
-    last_modified: 2026-09-14
+    author: "human:rene-ritchie"
+    last_modified: "2026-08-14"
   - id: youtube-recommendation-system-16533387-2026-10-10
     resource: https://support.google.com/youtube/answer/16533387?hl=en
     title: "YouTube's Recommendation System | YouTube Help"
-    author: youtube/help-center
-  - id: youtube-recommendation-system-snapshot-2026-10-10
-    resource: /raw/youtube-recommendation-system-16533387-2026-10-10.md
-    title: YouTube's Recommendation System 官方說明頁原始快照（2026-10-10）
+    author: "youtube/help-center"
+    last_modified: "unknown"
+    accessed_at: "2026-10-10"
   - id: youtube-recommendation-good-to-know-faq-16559651-2026-10-10
     resource: https://support.google.com/youtube/answer/16559651?hl=en
     title: "Good to know about recommendations for YouTube's recommendation system | YouTube Help"
-    author: youtube/help-center
-  - id: raw-youtube-recommendation-good-to-know-faq-16559651-2026-10-10
-    resource: /raw/youtube-recommendation-good-to-know-faq-16559651-2026-10-10.md
-    title: "YouTube recommendation FAQ（answer 16559651）官方說明頁原始快照（2026-10-10）"
+    author: "youtube/help-center"
+    last_modified: "unknown"
+    accessed_at: "2026-10-10"
   - id: youtube-creator-insider-chucky-mrbeast-2026-10-27
     resource: https://www.youtube.com/watch?v=Au_x7IRClH4
     title: "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm"
-    author: youtube/creator-insider-channel
-  - id: youtube-creator-insider-chucky-mrbeast-raw-2026-11-11
-    resource: /raw/youtube-creator-insider-mrbeast-chucky-dynamic-thumbnails-ab-algorithm-Au_x7IRClH4-2026-11-11.md
-    title: "Creator Insight 訪談 raw capture（Au_x7IRClH4、2026-11-11）"
-    author: process:creator-growth-capture
+    author: "youtube/creator-insider-channel"
+    last_modified: "2026-10-27"
+  - id: private-youtube-capture-snapshots
+    resource: urn:growth-wiki:private:youtube-discovery-capture-snapshots
+    access: private
+    title: "（私有參考，不可公開取用）上述官方頁面、文章與影片的擷取快照與 claim ledger（2026-08 至 2026-11）"
+    author: "process:creator-growth-capture"
+    last_modified: "2026-11-11"
 ---
+
+# 結論與適用條件
+
+- 本頁回答的是「YouTube 自己怎麼描述搜尋與推薦」：官方稱推薦依觀眾的行為與回饋、影片對相似觀眾的表現與滿意度訊號，為個別觀眾挑選影片。
+- 適用條件：只適用 YouTube，且只能當作平台說法與待驗假設的起點，不能當成因果處方或成效保證。
+- 平台規則與產品功能會變動，超過 `stale_after` 後應重新核對官方頁面。
 
 # 範圍與來源狀態
 
-本頁整理最新的 [YouTube performance FAQ 更新原始快照](/raw/youtube-performance-faq-2026-08-28.md)。來源是 YouTube 官方說明中心的現行頁面；本次快照擷取於 2026-08-27T22:17:33Z、HTTP Date 為 2026-08-27T22:16:45Z，response body 為 1,420,732 bytes、SHA-256 為 `475cd0746f828fe5ed5cb4946211993df51d131a088885b6aa68adb5eb80c9cb`。頁面未提供可核對的發布或最後修改日期，因此不把 HTTP Date 當作來源修改時間。與 [2026-08-26 快照](/raw/youtube-performance-faq-2026-08-26.md) 的位元組內容不同，舊快照維持不可變。[^youtube-performance-faq]
+本頁整理 [YouTube performance FAQ](https://support.google.com/youtube/answer/141805?hl=en)。擷取快照由私有素材池保存，不可公開取用；公開查證請以上述官方網址為準（內容可能已更新）。來源是 YouTube 官方說明中心的現行頁面；本次快照擷取於 2026-08-27T22:17:33Z、HTTP Date 為 2026-08-27T22:16:45Z，response body 為 1,420,732 bytes、SHA-256 為 `475cd0746f828fe5ed5cb4946211993df51d131a088885b6aa68adb5eb80c9cb`。頁面未提供可核對的發布或最後修改日期，因此不把 HTTP Date 當作來源修改時間。與 2026-08-26 擷取版本的位元組內容不同，舊快照維持不可變。[^youtube-performance-faq]
 
-本頁另納入 [YouTube Creator Liaison Rene’s Top Five 原始快照](/raw/youtube-rene-top-five-creator-liaison-2026-08-31.md)，用來記錄官方創作者溝通中對 audience demand、competition、seasonality、內容執行與 audience feeling 的 framing；該文章正文標示 2024-07-11，頁面 metadata 的 `dateModified` 為 2026-08-28，日期差異維持未正規化。[^youtube-rene-top-five-2024-07-11]
+本頁另納入 [YouTube Creator Liaison Rene’s Top Five](https://blog.youtube/creator-and-artist-stories/renes-top-five-july-11-2024/)，用來記錄官方創作者溝通中對 audience demand、competition、seasonality、內容執行與 audience feeling 的 framing；該文章正文標示 2024-07-11，頁面 metadata 的 `dateModified` 為 2026-08-28，日期差異維持未正規化。[^youtube-rene-top-five-2024-07-11]
 
-本頁於 2026-10-10 另納入 [YouTube's Recommendation System 官方說明頁原始快照](/raw/youtube-recommendation-system-16533387-2026-10-10.md)（answer `16533387`，與本頁主來源 answer `141805` 為不同 canonical URL 的獨立官方 artifact）；該快照擷取於 UTC `2026-10-10T01:54:08Z–01:56:46Z`、HTTP Date 為 `Sat, 10 Oct 2026 01:54:10 GMT`，response body 為 1,600,276 bytes、SHA-256 為 `6aba28f9781e4e52c48885db08a20b7f290b32f934741ffd3ce5283850edcb14`。頁面未提供可核對的發布或最後修改日期，因此不把 HTTP Date 當作來源修改時間。[^youtube-recommendation-system-16533387-2026-10-10]
+本頁於 2026-10-10 另納入 [YouTube's Recommendation System 官方說明頁](https://support.google.com/youtube/answer/16533387?hl=en)（answer `16533387`，與本頁主來源 answer `141805` 為不同 canonical URL 的獨立官方 artifact）；該快照擷取於 UTC `2026-10-10T01:54:08Z–01:56:46Z`、HTTP Date 為 `Sat, 10 Oct 2026 01:54:10 GMT`，response body 為 1,600,276 bytes、SHA-256 為 `6aba28f9781e4e52c48885db08a20b7f290b32f934741ffd3ce5283850edcb14`。頁面未提供可核對的發布或最後修改日期，因此不把 HTTP Date 當作來源修改時間。[^youtube-recommendation-system-16533387-2026-10-10]
 
-本頁於 2026-10-10 再納入 [YouTube recommendation FAQ「Good to know about recommendations」官方說明頁原始快照](/raw/youtube-recommendation-good-to-know-faq-16559651-2026-10-10.md)（answer `16559651`，與 answer `141805`、`16533387` 為不同 canonical URL 的獨立官方 artifact）；該快照擷取於 UTC `2026-10-10T04:56:25Z–04:56:27Z`、HTTP Date 為 `Sat, 10 Oct 2026 04:56:26 GMT`，response body 為 1,602,400 bytes、SHA-256 為 `298dfe89931d9981b87f048221bb52f9baa5ff0333132c90cfca60a96d735bea`。頁面未提供可核對的發布或最後修改日期，因此不把 HTTP Date 當作來源修改時間。[^youtube-recommendation-good-to-know-faq-16559651-2026-10-10]
+本頁於 2026-10-10 再納入 [YouTube recommendation FAQ「Good to know about recommendations」官方說明頁](https://support.google.com/youtube/answer/16559651?hl=en)（answer `16559651`，與 answer `141805`、`16533387` 為不同 canonical URL 的獨立官方 artifact）；該快照擷取於 UTC `2026-10-10T04:56:25Z–04:56:27Z`、HTTP Date 為 `Sat, 10 Oct 2026 04:56:26 GMT`，response body 為 1,602,400 bytes、SHA-256 為 `298dfe89931d9981b87f048221bb52f9baa5ff0333132c90cfca60a96d735bea`。頁面未提供可核對的發布或最後修改日期，因此不把 HTTP Date 當作來源修改時間。[^youtube-recommendation-good-to-know-faq-16559651-2026-10-10]
+
+# 支持證據與來源
+
+以下各節依性質分開：平台第一方說法、平台自報的觀察關聯與由功能推得的操作關聯。本頁沒有任何實測結果。
 
 # 平台說法
 
@@ -135,7 +118,7 @@ YouTube 另以官方公告介紹 Search profiles：可分享、可自訂且經�
 - YouTube vertical live 推出 practice mode：創作者可在 mobile 上先練習 chat、poll、stickers、green screens 與整體 stream，在零壓力環境中熟悉設定後，一鍵從 practice mode 切換到正式 vertical live。這是平台產品功能自述，未提供使用率、直播品質或觀眾留存效果量。[^youtube-creator-insider-practice-mode-search-profiles-2026-08-14]
 - Channel manager（非 channel owner）將開始收到與 channel owner 相同的 copyright claims 與 removal requests email notifications，讓 manager 對可能出現的版權限制有更完整的能見度；影片以「soon」描述時程，未提供發送範圍、頻率或處理效率量化結果。[^youtube-creator-insider-practice-mode-search-profiles-2026-08-14]
 - Google Search Console 推出新報告，讓創作者看到社群與影音頻道內容在搜尋上的呈現與表現，包括人們用哪些 queries 找到其內容、哪些 posts 最受歡迎等；未提供報告欄位完整規格、資料延遲或樣本定義。[^youtube-creator-insider-practice-mode-search-profiles-2026-08-14]
-- 同一影片重述 YPP qualified watch hours（公開長片與已封存直播）與 qualified Shorts views（公開 Shorts 的 engaged views）口徑，與 [YPP 合格觀看時數、Shorts 觀看次數 metric page](/metrics/youtube-ypp-qualified-watch-hours-views.md) 一致；本影片未新增排除項目或門檻數字。[^youtube-creator-insider-practice-mode-search-profiles-2026-08-14]
+- 同一影片重述 YPP qualified watch hours（公開長片與已封存直播）與 qualified Shorts views（公開 Shorts 的 engaged views）口徑，與本庫未收錄的 YPP 指標整理一致（該整理不在公開範圍，無法在此核對）；本影片未新增排除項目或門檻數字。[^youtube-creator-insider-practice-mode-search-profiles-2026-08-14]
 
 # 平台報告的觀察關聯
 
@@ -194,7 +177,7 @@ YouTube 另以官方公告介紹 Search profiles：可分享、可自訂且經�
 
 ## Creator Insight 2026-10-27：Dynamic Thumbnails、Custom Feeds 與探索機制（Chucky/MrBeast 訪談）
 
-YouTube Creator Insight 43 分鐘訪談影片 *Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm*（video ID `Au_x7IRClH4`，published UTC `2026-10-27T15:42:07Z`），由 Rene Ritchie（creator liaison）主持，受訪者為 Chucky（MrBeast head of virality）與 Todd Beaupré（YouTube Senior Director, Discovery & Growth）。以下為平台第一方口述；完整 claim ledger 與 capture metadata 見 [raw capture](/raw/youtube-creator-insider-mrbeast-chucky-dynamic-thumbnails-ab-algorithm-Au_x7IRClH4-2026-11-11.md)：
+YouTube Creator Insight 43 分鐘訪談影片 *Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm*（video ID `Au_x7IRClH4`，published UTC `2026-10-27T15:42:07Z`），由 Rene Ritchie（creator liaison）主持，受訪者為 Chucky（MrBeast head of virality）與 Todd Beaupré（YouTube Senior Director, Discovery & Growth）。以下為平台第一方口述；[公開影片](https://www.youtube.com/watch?v=Au_x7IRClH4)可核對；完整 claim ledger 與 capture metadata 為私有紀錄，不可公開取用：
 
 - **現行 thumbnail A/B testing 近似隨機均分**：Todd Beaupré 表示現行 title/thumbnail A/B test「pretty much an even split randomly who sees it」（變體曝光大致隨機均分）。這是平台對現行產品行為的第一方說法，無流量分配比例數字。[^youtube-creator-insider-chucky-mrbeast-2026-10-27]
 - **Dynamic thumbnails 新演算法**：引入部分 randomness 以學習，但「ultimately we're going to start shifting the traffic in the direction that is working」——若某 thumbnail 對特定 audience 表現好就增加其 impressions；平台稱這會較快從失敗中學習、降低測試風險。Todd 另舉例 segment features（location、該觀眾此前觀看本頻道的程度 new vs core fan）並表示會與創作者迭代 segments；屬口頭舉例，非最終產品規格。[^youtube-creator-insider-chucky-mrbeast-2026-10-27]
@@ -210,7 +193,7 @@ YouTube Creator Insight 43 分鐘訪談影片 *Chucky (MrBeast) on Dynamic Thumb
 - 來源把適用對象限定為具相當追蹤規模且符合資格的創作者；不能把它當成所有新創作者都能立即使用的普遍獲客策略，資格與產品可用性應重新查核。[^youtube-search-profiles-2026-06-04]
 - 研究內容選題時，可把 demand、competition、seasonality、具體執行與 audience feeling 作為分開記錄的情境欄位，再與曝光、觀看、留存及追蹤轉換結果連接；這是由官方 Q&A 轉成的研究記錄建議，不是來源已驗證的成長機制。[^youtube-rene-top-five-2024-07-11]
 
-# 因果證據界線
+# 目前證據還沒證明什麼（Open Gaps）：因果證據界線
 
 本頁來源是平台說明、平台自述分析摘要、Creator Liaison 文章與產品公告，不是完整的同行評審研究報告。這些快照沒有提供上述分析、Search profile（含 2026-08-14 影片給出的 35,000／100,000 門檻數字）、practice mode、manager copyright email、Search Console 新報告、內容選題／執行建議或推薦說法對曝光、點擊、觀看、訂閱、品牌合作與收入影響的完整研究設計、樣本框、控制變項、效果量或不確定性，因此本頁不把「上傳頻率不影響長期觀看」、「休更不傷害頻道」、更廣主題／更強 value 提升成效、Search profile 提升可見性或任何推薦訊號描述提升為普遍因果定律。這些主張仍應以原始研究或具可重建方法的資料進一步核對。[^youtube-rene-top-five-2024-07-11]
 
@@ -230,15 +213,19 @@ answer `16533387` 說明頁的「publish time 未觀察到影響長期觀看」�
 
 以上是研究問題，不是已驗證的成長建議；本輪不執行成長實驗。
 
-[^youtube-performance-faq]: Google/YouTube Help, “YouTube performance FAQ & Troubleshooting”, <https://support.google.com/youtube/answer/141805?hl=en>；最新不可變快照見 [/raw/youtube-performance-faq-2026-08-28.md](/raw/youtube-performance-faq-2026-08-28.md)，前一快照見 [/raw/youtube-performance-faq-2026-08-26.md](/raw/youtube-performance-faq-2026-08-26.md)。
-[^youtube-search-profiles-2026-06-04]: YouTube Official Blog, “Introducing Search profiles: A new, official presence for creators on Google”, 2026-06-04, <https://blog.youtube/news-and-events/google-search-profiles-for-creators/>；不可變快照見 [/raw/youtube-search-profiles-for-creators-2026-08-27.md](/raw/youtube-search-profiles-for-creators-2026-08-27.md)。
-[^youtube-rene-top-five-2024-07-11]: YouTube Official Blog, “Rene’s Top Five on YouTube: July 11, 2024 edition”, published 2024-07-11 and modified 2026-08-28, <https://blog.youtube/creator-and-artist-stories/renes-top-five-july-11-2024/>；不可變快照見 [/raw/youtube-rene-top-five-creator-liaison-2026-08-31.md](/raw/youtube-rene-top-five-creator-liaison-2026-08-31.md)。
-[^youtube-creator-insider-algorithm-2026-09-01]: YouTube Creator Insider, “YouTube Algorithm 2026 - What Creators Need to Know,” uploaded 2026-09-01, <https://www.youtube.com/watch?v=rHLjxrbXmmY>；不可變原始快照見 [/raw/youtube-creator-insider-algorithm-recommendation-system-beaupre-2026-09-13.md](/raw/youtube-creator-insider-algorithm-recommendation-system-beaupre-2026-09-13.md)。
-[^youtube-creator-insider-cooked-2026-09-06]: YouTube Creator Insider, “If your subscribers don't watch is your video cooked?”, uploaded 2026-09-06（23 秒短影片）, <https://www.youtube.com/watch?v=9stKUnKoUw4>；不可變原始快照見 [/raw/youtube-creator-insider-subscriber-watch-algorithm-cooked-2026-09-13.md](/raw/youtube-creator-insider-subscriber-watch-algorithm-cooked-2026-09-13.md)。
-[^youtube-creator-insider-practice-mode-search-profiles-2026-08-14]: Rene Ritchie, “New! Practice Mode, Copyright Email, Qualified Views, and Search Profiles Update”, YouTube Creator Insider（YouTube 官方創作者頻道）, uploaded 2026-08-14, <https://www.youtube.com/watch?v=Olq_R5oPnm8>；不可變原始快照見 [/raw/youtube-creator-insider-practice-mode-copyright-email-qualified-views-search-profiles-2026-09-14.md](/raw/youtube-creator-insider-practice-mode-copyright-email-qualified-views-search-profiles-2026-09-14.md)。
-[^youtube-recommendation-system-16533387-2026-10-10]: Google/YouTube Help, “YouTube's Recommendation System”, <https://support.google.com/youtube/answer/16533387?hl=en>；不可變快照見 [/raw/youtube-recommendation-system-16533387-2026-10-10.md](/raw/youtube-recommendation-system-16533387-2026-10-10.md)（HTML 快照 SHA-256 `6aba28f9…edcb14`，capture window UTC `2026-10-10T01:54:08Z–01:56:46Z`）。
-[^youtube-recommendation-good-to-know-faq-16559651-2026-10-10]: Google/YouTube Help, “Good to know about recommendations for YouTube's recommendation system”, <https://support.google.com/youtube/answer/16559651?hl=en>；不可變快照見 [/raw/youtube-recommendation-good-to-know-faq-16559651-2026-10-10.md](/raw/youtube-recommendation-good-to-know-faq-16559651-2026-10-10.md)（HTML 快照 SHA-256 `298dfe89…735bea`，capture window UTC `2026-10-10T04:56:25Z–04:56:27Z`）。
-[^youtube-creator-insider-chucky-mrbeast-2026-10-27]: YouTube Creator Insight, “Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm”, uploaded 2026-10-27T15:42:07Z（video ID `Au_x7IRClH4`、43 分 38 秒訪談；受訪者 Chucky〈MrBeast head of virality〉與 Todd Beaupré〈YouTube Senior Director, Discovery & Growth〉）, <https://www.youtube.com/watch?v=Au_x7IRClH4>；不可變原始快照見 [/raw/youtube-creator-insider-mrbeast-chucky-dynamic-thumbnails-ab-algorithm-Au_x7IRClH4-2026-11-11.md](/raw/youtube-creator-insider-mrbeast-chucky-dynamic-thumbnails-ab-algorithm-Au_x7IRClH4-2026-11-11.md)（capture window UTC `2026-11-11T12:17:13Z–12:20:42Z`）。
+# 演進與取代紀錄
 
+- 2026-08 至 2026-11：陸續併入官方 FAQ、文章與 Creator Insider 影片。
+- 2026-12-04：移除無法公開開啟的快照連結與本庫不存在的頁面連結，改附公開網址；補四段式結構與 `stale_after`。本次未重新開啟各網址核對內容，結論未變，沒有取代任何舊結論。
+- 相關決策頁：[[questions/should-a-new-channel-chase-upload-frequency|新頻道要不要硬撐高頻發布？]]
 
-[Google Search AI 報表點擊與 CTR](/metrics/google-search-ai-performance-clicks-2026.md) 衡量 Google Search／Discover 帶往已驗證 YouTube 資源的表現，與 YouTube 站內發現不同。
+[^youtube-performance-faq]: Google/YouTube Help, “YouTube performance FAQ & Troubleshooting”, <https://support.google.com/youtube/answer/141805?hl=en>。
+[^youtube-search-profiles-2026-06-04]: YouTube Official Blog, “Introducing Search profiles: A new, official presence for creators on Google”, 2026-06-04, <https://blog.youtube/news-and-events/google-search-profiles-for-creators/>。
+[^youtube-rene-top-five-2024-07-11]: YouTube Official Blog, “Rene’s Top Five on YouTube: July 11, 2024 edition”, published 2024-07-11 and modified 2026-08-28, <https://blog.youtube/creator-and-artist-stories/renes-top-five-july-11-2024/>。
+[^youtube-creator-insider-algorithm-2026-09-01]: YouTube Creator Insider, “YouTube Algorithm 2026 - What Creators Need to Know,” uploaded 2026-09-01, <https://www.youtube.com/watch?v=rHLjxrbXmmY>。
+[^youtube-creator-insider-cooked-2026-09-06]: YouTube Creator Insider, “If your subscribers don't watch is your video cooked?”, uploaded 2026-09-06（23 秒短影片）, <https://www.youtube.com/watch?v=9stKUnKoUw4>。
+[^youtube-creator-insider-practice-mode-search-profiles-2026-08-14]: Rene Ritchie, “New! Practice Mode, Copyright Email, Qualified Views, and Search Profiles Update”, YouTube Creator Insider（YouTube 官方創作者頻道）, uploaded 2026-08-14, <https://www.youtube.com/watch?v=Olq_R5oPnm8>。
+[^youtube-recommendation-system-16533387-2026-10-10]: Google/YouTube Help, “YouTube's Recommendation System”, <https://support.google.com/youtube/answer/16533387?hl=en>（HTML 快照 SHA-256 `6aba28f9…edcb14`，capture window UTC `2026-10-10T01:54:08Z–01:56:46Z`）。
+[^youtube-recommendation-good-to-know-faq-16559651-2026-10-10]: Google/YouTube Help, “Good to know about recommendations for YouTube's recommendation system”, <https://support.google.com/youtube/answer/16559651?hl=en>（HTML 快照 SHA-256 `298dfe89…735bea`，capture window UTC `2026-10-10T04:56:25Z–04:56:27Z`）。
+[^youtube-creator-insider-chucky-mrbeast-2026-10-27]: YouTube Creator Insight, “Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm”, uploaded 2026-10-27T15:42:07Z（video ID `Au_x7IRClH4`、43 分 38 秒訪談；受訪者 Chucky〈MrBeast head of virality〉與 Todd Beaupré〈YouTube Senior Director, Discovery & Growth〉）, <https://www.youtube.com/watch?v=Au_x7IRClH4>（capture window UTC `2026-11-11T12:17:13Z–12:20:42Z`）。
+
