@@ -20,28 +20,35 @@ generated:
   by: gemini/hydrogen
   at: 2026-11-28
 sources:
-  - id: youtube-joeman-7udewptr87m-raw
-    resource: /raw/youtube-joeman-chen-xiuping-short-video-monetization-2026-11-28.md
-    title: "Joeman《網紅觀察室》ft. 陳修平：短影音商業變現、精準流量與素人起號（2026-11-28 capture）"
-    author: human:joeman
-    publisher: "Joeman"
-    last_modified: 2026-11-27
-  - id: local-transcript-joeman-7udewptr87m
-    resource: knowledge/channel-transcripts/youtube/joeman/7UdewPtr87M.md
-    title: "Joeman《網紅觀察室》ft. 陳修平 完整逐字稿"
-    author: process:groq-stt
-    last_modified: 2026-11-28
+  - id: youtube-joeman-7udewptr87m
+    resource: https://www.youtube.com/watch?v=7UdewPtr87M
+    title: "Joeman《網紅觀察室》ft. 陳修平：短影音商業變現、精準流量與素人起號"
+    author: "human:joeman"
+    last_modified: "2026-11-27"
+  - id: private-transcript-joeman-7udewptr87m
+    resource: urn:growth-wiki:private:joeman-7udewptr87m-transcript
+    access: private
+    title: "（私有參考，不可公開取用）本片的機器轉錄逐字稿、capture metadata、ASR hash 與完整 claim ledger"
+    author: "process:groq-stt"
+    last_modified: "2026-11-28"
 published_at: 2026-11-27
 captured_at: 2026-11-28
 ---
+
+# 結論與適用條件
+
+- 這支對談提供一組觀察框架：起號目標（被記住 vs 帶來成交）不同，內容與變現路徑就不同。
+- 適用條件：只能當作單一節目的講者觀點與待驗假說。講者之一同時在推廣課程，營收、成功率等數字未經獨立驗證。
 
 # 範圍與來源性質
 
 本頁整理 Joeman《網紅觀察室》訪談陳修平的公開影片（`7UdewPtr87M`，2026-11-27 發布）。影片說明欄包含「陳修平短影音變現課｜2.5 小時免費體驗課」報名連結，屬於**創作者對談兼商業課程推廣來源**，不是平台第一方文件，也不是可驗證因果的對照實驗。
 
-原始 metadata、capture 紀錄、ASR hash 與完整 claim ledger 見 [raw wrapper](/raw/youtube-joeman-chen-xiuping-short-video-monetization-2026-11-28.md)；完整 815 段逐字稿保存在工作區 `knowledge/channel-transcripts/youtube/joeman/7UdewPtr87M.md`。
+公開查證請看[原始影片](https://www.youtube.com/watch?v=7UdewPtr87M)（內文時間碼對應影片時間）。capture 紀錄、完整 claim ledger 與 815 段機器逐字稿為私有參考，不可公開取用。
 
-# 這支對談對 Growth KB 新增的觀察框架
+# 支持證據與來源：這支對談新增的觀察框架
+
+以下全部是講者口述（觀察與自述），沒有平台第一方公告，也沒有實測結果。
 
 ## 1. 兩種起號目標的視角分歧
 
@@ -69,7 +76,14 @@ captured_at: 2026-11-28
 - **極簡口播與批次拍攝**：手機直式對鏡頭口播、不追求精緻運鏡與大量字卡特效，降低單支影片的時間與心理成本（例如兩小時換三套衣服一次拍十支）。
 - **脫敏練習法**：針對面對鏡頭尷尬的新手，先以「不打算上傳」的心態每日錄製三支口播，累積量變以消除鏡頭抗拒。
 
-# 證據界線與 Claim ledger
+# 目前證據還沒證明什麼（Open Gaps）
+
+- 任何一種起號方法能提升流量或營收（見下表 C04）。
+- 講者自述的成功率、成本差距與營收（C03）缺分母、對照組與稽核。
+- 分潤與成本數字是否代表一般頻道（C02）。
+- **邀請補實測**：用同一題材比較兩種起號目標的內容，附口徑與原始數字開分支。
+
+## 證據界線與 Claim ledger
 
 | ID | 命題 | status | 使用界線 |
 |---|---|---|---|
@@ -80,5 +94,10 @@ captured_at: 2026-11-28
 
 # 相關條目
 
-- [志祺七七：YouTube 觀看口徑、YPP 門檻與 Shopping 實作案例（2026）](/cases/youtube-shasha77-view-count-ypp-shopping-2026.md) — 同為台灣創作者實務案例，補充了 YouTube 官方觀看口徑與聯盟導購（Shopping）的具體機制，可與本頁的四種變現路徑對照閱讀。
-- [Instagram AI creator「刺蝟星球」（@hedge.sphere.ai）：AIGC 垂直領域 Reels 短影音知識庫與受眾增長案例（2026-10-13 capture）](/cases/instagram-hedge-sphere-ai-creator-analysis-2026.md) — 另一個以短影音 Reels 導流至付費課程社群（Whop）的帳號案例，可作為本頁「自有產品變現」路徑的跨平台參照。
+- [[questions/what-should-a-view-lead-to|開帳號前：我希望一次觀看最後換來什麼？]]
+- [[platforms/youtube-performance-discovery|YouTube 搜尋與推薦：官方效能 FAQ]]
+
+# 演進與取代紀錄
+
+- 2026-11-28：依公開影片與逐字稿建立。
+- 2026-12-04：移除私有工作區路徑、無法公開開啟的快照連結與本庫不存在的頁面連結；補四段式結構。結論未變，沒有取代任何舊結論。

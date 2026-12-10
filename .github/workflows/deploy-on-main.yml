@@ -1,0 +1,111 @@
+name: Deploy HatWiki on main
+
+# PR 合併進 main 後，重建並部署 hatwiki-growth-hitl 公開站。
+#
+# 需要在本 repo 設定的 Actions secrets：
+#   HATWIKI_DEPLOY_TOKEN   可讀取 daubas/hatwiki contents 的 token
+#   CLOUDFLARE_API_TOKEN   可部署 hatwiki-growth-hitl Worker 的 token
+#   CLOUDFLARE_ACCOUNT_ID  Cloudflare account id
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# 部署直接在本 job 內執行，所以這個群組能讓部署排隊，不會中途取消。
+# 每次都建置「執行當下」的最新 main，重跑舊 run 也不會把舊內容蓋回去。
+concurrency:
+  group: deploy-hatwiki-growth-hitl
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      WIKI_REPO: ${{ github.repository }}
+    steps:
+      - name: Check required secrets
+        env:
+          HATWIKI_DEPLOY_TOKEN: ${{ secrets.HATWIKI_DEPLOY_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          missing=0
+          for name in HATWIKI_DEPLOY_TOKEN CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do
+            if [ -z "${!name}" ]; then
+              echo "::error::缺少 repo secret $name"
+              missing=1
+            fi
+          done
+          exit $missing
+
+      - name: Checkout latest main of this wiki
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: wiki
+          persist-credentials: false
+
+      - name: Re-run PR Gate on the commit to publish
+        id: wiki
+        run: |
+          python3 -B wiki/.github/scripts/check_pr_gate.py --root wiki
+          echo "sha=$(git -C wiki rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout daubas/hatwiki
+        uses: actions/checkout@v4
+        with:
+          repository: daubas/hatwiki
+          ref: main
+          token: ${{ secrets.HATWIKI_DEPLOY_TOKEN }}
+          path: hatwiki
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.16.0
+          cache: npm
+          cache-dependency-path: hatwiki/package-lock.json
+
+      - name: Install
+        working-directory: hatwiki
+        run: npm ci
+
+      - name: Fetch wiki and build
+        working-directory: hatwiki
+        env:
+          WIKI_PUBLIC_REF: ${{ steps.wiki.outputs.sha }}
+        run: |
+          cp wrangler.growth-wiki-hitl.jsonc wrangler.jsonc
+          npm run fetch-wiki
+          test -f .wiki-external/overview.md
+          HATWIKI_WIKI_DIR=.wiki-external npm run build
+
+      - name: Verify build targets hatwiki-growth-hitl
+        working-directory: hatwiki
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const pointer = ".wrangler/deploy/config.json";
+            const { configPath } = JSON.parse(fs.readFileSync(pointer, "utf8"));
+            const config = JSON.parse(fs.readFileSync(path.resolve(path.dirname(pointer), configPath), "utf8"));
+            if (config.name !== "hatwiki-growth-hitl") {
+              console.error("unexpected worker name: " + config.name);
+              process.exit(1);
+            }
+          '
+
+      - name: Deploy
+        working-directory: hatwiki
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx wrangler deploy
+
+      - name: Record published commit
+        run: echo "Published ${WIKI_REPO}@${{ steps.wiki.outputs.sha }}" >> "$GITHUB_STEP_SUMMARY"

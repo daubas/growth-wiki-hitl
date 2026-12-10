@@ -15,49 +15,71 @@ tags:
   - retention
   - causal-boundary
 status: draft
+stale_after: "2027-09-17"
 generated:
   by: creator-growth/gpt-5.6-luna
   at: 2026-09-18T03:09:20Z
 sources:
-  - id: raw-escalate-597
-    resource: /raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.md
-    title: "Merona Space 數位內容策略與創意工作坊品牌發展：Escalate 原始案例研究 wrapper（2026-09-18 capture）"
-    author: process:creator-growth-capture
   - id: doi-escalate-597
     resource: https://doi.org/10.61536/escalate.v4i02.597
     title: "Digital Content Strategy as a Marketing Tool in Creative Business Development: Case Study of the Merona Space Workshop Brand"
-    author: human:marsya-putri-putut-raka-santoso
+    author: "human:marsya-putri-putut-raka-santoso"
+    last_modified: "2026-09-17"
   - id: publisher-pdf-escalate-597
-    resource: /raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.publisher-pdf.pdf
+    resource: https://journal.takaza.id/index.php/escalate/article/download/597/485
     title: "Escalate publisher PDF"
-    author: process:publisher-http
-  - id: fulltext-escalate-597
-    resource: /raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.pdftotext.txt
-    title: "Local pdftotext extraction from publisher PDF"
-    author: process:pdftotext
+    author: "human:marsya-putri-putut-raka-santoso"
+    last_modified: "2026-09-17"
+  - id: publisher-landing-escalate-597
+    resource: https://journal.takaza.id/index.php/escalate/article/view/597
+    title: "Escalate publisher landing page"
+    author: "human:marsya-putri-putut-raka-santoso"
+    last_modified: "2026-09-17"
   - id: crossref-escalate-597
     resource: https://api.crossref.org/works/10.61536/escalate.v4i02.597
     title: "Crossref work metadata for DOI 10.61536/escalate.v4i02.597"
-    author: process:crossref-api
-  - id: publisher-landing-escalate-597
-    resource: /raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.publisher-landing.html
-    title: "Escalate publisher landing page"
-    author: process:publisher-http
+    author: "process:crossref-api"
+    last_modified: "unknown"
+    accessed_at: "2026-09-18"
+  - id: raw-escalate-597
+    resource: urn:growth-wiki:private:escalate-597-capture-wrapper
+    access: private
+    title: "（私有參考，不可公開取用）原始研究 capture 紀錄（payload、HTTP status、日期與權利邊界）"
+    author: "process:creator-growth-capture"
+    last_modified: "2026-09-18"
+  - id: fulltext-escalate-597
+    resource: urn:growth-wiki:private:escalate-597-fulltext-extraction
+    access: private
+    title: "（私有參考，不可公開取用）由 publisher PDF 以 pdftotext 抽出的全文；公開查證請用 publisher PDF"
+    author: "process:pdftotext"
+    last_modified: "2026-09-18"
   - id: evidence-lifecycle
-    resource: /methods/evidence-lifecycle.md
-    title: "Creator Growth 證據生命週期"
-    author: process:creator-growth-kb
+    resource: urn:growth-wiki:private:creator-growth-evidence-lifecycle
+    access: private
+    title: "（私有參考，不可公開取用）內部證據生命週期方法文件"
+    author: "process:creator-growth-kb"
+    last_modified: "unknown"
+    accessed_at: "2026-09-18"
 published_at: "Crossref and OpenAlex report 2026-09-17; publisher PDF front matter reports Accepted 2026-09-17 and Volume 4 issue 02 (2026)."
 captured_at: "2026-09-18T03:08:21Z–2026-09-18T03:09:20Z"
 ---
 
+# 結論與適用條件
+
+- 可帶走的是一個量測習慣：發現、確認、互動、報名、回訪是不同事件，分開記錄。
+- 適用條件：依據只有 Bandung 單一創意工作坊的質性研究，只能當待驗框架，不是平台規則或成效保證。
+
 # 範圍與來源狀態
 
-本頁是 `draft` 的策略證據整理，來源為 Escalate: Economics and Business Journal 的 Merona Space creative workshop 單一案例；不是 Instagram、TikTok、Threads、Meta、ByteDance 或其他平台的官方推薦、搜尋、分發、廣告拍賣或變現規格，也不是本 KB 對期刊同行評審流程的獨立查核。完整 capture、payload、HTTP status、日期與權利邊界見 [原始研究 wrapper](/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.md)。[^raw-escalate-597][^doi-escalate-597]
+本頁是 `draft` 的策略證據整理，來源為 Escalate: Economics and Business Journal 的 Merona Space creative workshop 單一案例；不是 Instagram、TikTok、Threads、Meta、ByteDance 或其他平台的官方推薦、搜尋、分發、廣告拍賣或變現規格，也不是本 KB 對期刊同行評審流程的獨立查核。公開查證請用 [DOI](https://doi.org/10.61536/escalate.v4i02.597) 與 [publisher PDF](https://journal.takaza.id/index.php/escalate/article/download/597/485)；完整 capture 紀錄為私有參考，不可公開取用。[^raw-escalate-597][^doi-escalate-597]
 
 來源依變項與 outcome 是個案內的 workshop attendance／registration decision、next-workshop intention 與合作網絡敘述；不能直接改寫成跨品牌 conversion rate、repeat purchase、creator retention、GMV 或 revenue。[^publisher-pdf-escalate-597]
 
-# 來源報告的研究設計
+# 支持證據與來源
+
+以下是單一研究的個案觀察與自陳資料；沒有平台第一方公告，也沒有實測結果。
+
+## 來源報告的研究設計
 
 - **案例**：Bandung 的 Merona Space，研究聚焦 `@merona_space` 與其 workshop marketing／creative-business development。
 - **資料**：深度訪談、參與觀察、文件與社群內容觀察，並使用 source triangulation、technical triangulation 與 expert validation。[^raw-escalate-597][^fulltext-escalate-597]
@@ -86,7 +108,7 @@ captured_at: "2026-09-18T03:08:21Z–2026-09-18T03:09:20Z"
 5. **把活動體驗與 repeat attendance 分開**：next-workshop intention 只是近端 self-report，不等於實際回訪；需追蹤 attendance history、return window、repeat purchase／registration 與退款。
 6. **若要驗證 creator-growth relevance，補平台與交易資料**：應連接 impression、non-follower reach、profile visit、link click、registration attribution、paid order、repeat attendance、refund 與 revenue；本來源沒有這些資料。
 
-# 平台說法、觀察關聯與因果證據分界
+# 目前證據還沒證明什麼（Open Gaps）：平台說法、觀察關聯與因果分界
 
 ## 平台說法
 
@@ -102,13 +124,12 @@ captured_at: "2026-09-18T03:08:21Z–2026-09-18T03:09:20Z"
 
 # Related knowledge
 
-- 可與 [Instagram influencer 的享樂 × 資訊雙重訴求：認同、真實性與可信度的待驗框架](/strategies/instagram-influencer-hedonic-informative-values-tap-water-2026.md) 對讀：兩者都處理內容價值與受眾反應，但本頁是單一創意工作坊案例，不能合併成 Instagram 通用內容配方。
-- 可與 [YouTube 弱表現後的發布節奏與內容轉向：settled performance signal 待驗框架](/strategies/youtube-upload-timing-after-weak-video-info-2026.md) 對照：本頁把 acquisition／confirmation／registration／repeat intention 分段；YouTube 頁面處理發布節奏與內容轉向的 observational panel，研究設計與 outcome 不同。
-- 可與 [短影音敘事的人機協作、CTA 清晰度與情緒共鳴：轉換意圖待驗框架](/strategies/short-form-storytelling-human-ai-collaboration-conversion-2026.md) 對照：兩者都要求把內容訊號與實際轉換分層，但本頁沒有量化 regression 或 experimental effect。
+- [[questions/do-comments-mean-the-content-worked|留言很多，代表內容有效嗎？]]
+- [[questions/what-should-a-view-lead-to|開帳號前：我希望一次觀看最後換來什麼？]]
 
 # Claim ledger
 
-|| ID | 整理後主張 | Status | 證據界線 |
+| ID | 整理後主張 | Status | 證據界線 |
 |---|---|---|---|
 | C01 | 來源是 Merona Space 的質性單一案例研究，使用訪談、參與觀察、文件與 triangulation。 | supported | Publisher PDF methods、abstract 與 landing metadata。[^publisher-pdf-escalate-597][^fulltext-escalate-597] |
 | C02 | 個案以 Instagram 為主要平台，TikTok、Threads 與 Instagram Ads 為輔，內容強調 hook、benefit、活動氛圍與 workshop experience。 | supported as case-reported practice | 來自受訪者與作者整理；不是平台官方 guidance 或外部效果驗證。[^fulltext-escalate-597] |
@@ -123,10 +144,15 @@ captured_at: "2026-09-18T03:08:21Z–2026-09-18T03:09:20Z"
 
 本頁維持 `draft`、無 `verified`。它可作為「把 discovery、confirmation、engagement、registration 與 repeat attendance 分段量測」的待驗框架；不構成平台規則、成長保證或因果處方。[^raw-escalate-597]
 
-[^raw-escalate-597]: Creator Growth KB, “Merona Space 數位內容策略與創意工作坊品牌發展：Escalate 原始案例研究 wrapper（2026-09-18 capture）,” [/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.md](/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.md)。
+# 演進與取代紀錄
+
+- 2026-09-18：依研究原文建立。
+- 2026-12-04：移除無法公開開啟的快照連結與本庫不存在的頁面連結，改附公開網址；補四段式結構與 `stale_after`。本次未重新開啟各網址核對內容，結論未變，沒有取代任何舊結論。
+
+[^raw-escalate-597]: 原始研究 capture 紀錄（2026-09-18），私有參考，不可公開取用。
 [^doi-escalate-597]: Canonical DOI for “Digital Content Strategy as a Marketing Tool in Creative Business Development: Case Study of the Merona Space Workshop Brand,” <https://doi.org/10.61536/escalate.v4i02.597>。
-[^publisher-pdf-escalate-597]: Escalate publisher PDF, <https://journal.takaza.id/index.php/escalate/article/download/597/485>；不可變保存見 [/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.publisher-pdf.pdf](/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.publisher-pdf.pdf)。
-[^fulltext-escalate-597]: Local `pdftotext` extraction from the publisher PDF，見 [/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.pdftotext.txt](/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.pdftotext.txt)。
-[^crossref-escalate-597]: Crossref work metadata, <https://api.crossref.org/works/10.61536/escalate.v4i02.597>；不可變保存見 [/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.crossref.json](/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.crossref.json)。
-[^publisher-landing-escalate-597]: Publisher landing page, <https://journal.takaza.id/index.php/escalate/article/view/597>；不可變保存見 [/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.publisher-landing.html](/raw/escalate-merona-space-digital-content-strategy-workshop-brand-2026-09-18.publisher-landing.html)。
-[^evidence-lifecycle]: Creator Growth 證據生命週期，[/methods/evidence-lifecycle.md](/methods/evidence-lifecycle.md)。
+[^publisher-pdf-escalate-597]: Escalate publisher PDF, <https://journal.takaza.id/index.php/escalate/article/download/597/485>。
+[^fulltext-escalate-597]: 由 publisher PDF 抽出的全文（私有參考，不可公開取用）；公開查證請用上述 publisher PDF。
+[^crossref-escalate-597]: Crossref work metadata, <https://api.crossref.org/works/10.61536/escalate.v4i02.597>。
+[^publisher-landing-escalate-597]: Publisher landing page, <https://journal.takaza.id/index.php/escalate/article/view/597>。
+[^evidence-lifecycle]: 內部證據生命週期方法文件，私有參考，不可公開取用。
